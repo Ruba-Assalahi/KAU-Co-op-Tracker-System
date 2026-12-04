@@ -1,0 +1,19 @@
+public class Student extends User{
+    private int studentID;
+    private String major;
+    private TrainingDatabase db;
+
+    public Student(int userID, String name, String email, String password,int studentID, String major, TrainingDatabase db) {
+        super(userID, name, email, password);
+        this.studentID = studentID;
+        this.major = major;
+        this.db = db;
+    }
+
+    public int getStudentID() { 
+        return studentID; 
+    }
+    public String getMajor() {
+        return major; 
+    }
+}
