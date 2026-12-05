@@ -19,7 +19,6 @@ public class Application {
         this.status = ApplicationStatus.Pending;   
     }
 
-   
     public int getApplicationID() {
         return applicationID;
     }
