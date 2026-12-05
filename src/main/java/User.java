@@ -1,4 +1,5 @@
 public abstract class User {
+    //Defining The vairables for the User Class
     private int userID;
     private String name;
     private String email;
@@ -10,7 +11,7 @@ public abstract class User {
         this.email = email;
         this.password = password;
     }
-    
+    //getters
     public int getUserID() {
         return userID; 
     }
