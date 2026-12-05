@@ -1,4 +1,5 @@
 public class Opportunity {
+    //Defining the vairable for the Oppertunity class
     private int opportunityID;
     private String title;
     private String description;
@@ -10,7 +11,7 @@ public class Opportunity {
         this.description = description;
         this.location = location;
     }
-
+   //getters 
     public int getOpportunityID() { 
         return opportunityID; 
     }
