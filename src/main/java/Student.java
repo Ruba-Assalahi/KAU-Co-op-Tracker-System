@@ -3,7 +3,7 @@ public class Student extends User{
     private int studentID;
     private String major;
     private TrainingDatabase db;
-
+    //constroctor
     public Student(int userID, String name, String email, String password,int studentID, String major, TrainingDatabase db) {
         super(userID, name, email, password);
         this.studentID = studentID;
