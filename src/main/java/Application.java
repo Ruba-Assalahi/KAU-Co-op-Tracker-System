@@ -1,4 +1,5 @@
 public class Application {
+    //Defines possible statuses of an application
     public enum ApplicationStatus {
         Pending,
         Accepted,
@@ -10,7 +11,7 @@ public class Application {
     private  ApplicationStatus status;
     private Opportunity opportunity;
 
-
+    //Initializes a new application
     public Application(int applicationID, Student student, Opportunity opportunity, String applicationData) {
         this.applicationID = applicationID;
         this.student = student;
@@ -19,6 +20,7 @@ public class Application {
         this.status = ApplicationStatus.Pending;   
     }
 
+    //Getters
     public int getApplicationID() {
         return applicationID;
     }
@@ -39,6 +41,7 @@ public class Application {
         return status;
     }
 
+    //Setter
     void setStatus(ApplicationStatus status) {
         this.status = status;
     }
