@@ -4,7 +4,7 @@ public class Opportunity {
     private String title;
     private String description;
     private String location;
-
+    //Constructor creats a new opportunity
     public Opportunity(int opportunityID, String title, String description, String location) {
         this.opportunityID = opportunityID;
         this.title = title;
