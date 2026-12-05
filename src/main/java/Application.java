@@ -43,5 +43,4 @@ public class Application {
     void setStatus(ApplicationStatus status) {
         this.status = status;
     }
-
 }
