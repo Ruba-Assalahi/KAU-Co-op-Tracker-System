@@ -32,5 +32,6 @@ public class TrainingDatabase {
             throw new IllegalArgumentException("Status cannot be null");
         }
         application.setStatus(status);
+        
     }
 }
