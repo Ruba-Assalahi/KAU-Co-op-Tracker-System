@@ -11,5 +11,4 @@ public class TrainingSupervisor extends User{
     public String getOrganization() { 
         return organization; 
     }
-
 }
