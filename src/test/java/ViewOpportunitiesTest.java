@@ -50,11 +50,15 @@ public class ViewOpportunitiesTest {
         assertEquals("Jeddah", result.get(0).getLocation());
         assertEquals("Riyadh", result.get(1).getLocation());
     }
-    @Test(expected = IllegalArgumentException.class)
+    @Test
     public void returnsEmptyList() {
-        supervisor.postOpportunity(null,null,null);
-        List<Opportunity> result = student.viewOpportunities();
-        assertTrue(result.isEmpty());
+              List<Opportunity> result = student.viewOpportunities();
+             assertTrue(result.isEmpty());
     }
+    @Test(expected = IllegalArgumentException.class)
+     public void returnsError(){
+      supervisor.postOpportunity(null,null,null);
+    }
+    
     
 }
