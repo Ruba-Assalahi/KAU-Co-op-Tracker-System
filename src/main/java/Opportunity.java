@@ -17,6 +17,9 @@ public class Opportunity {
     public int getOpportunityID() { 
         return opportunityID; 
     }
+    public TrainingSupervisor getSupervisor() {
+        return supervisor;
+    }
     public String getTitle() { 
         return title; 
     }
