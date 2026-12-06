@@ -11,7 +11,6 @@ public class TrainingDatabase {
         if (supervisor == null) {
             throw new IllegalArgumentException("Supervisor is invalid");
         }
-
         Opportunity opportunity = new Opportunity(opportunities.size() + 1,supervisor,title,description,location);
         opportunities.add(opportunity);
         return opportunity;

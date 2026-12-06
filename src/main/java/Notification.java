@@ -1,4 +1,5 @@
 public class Notification {
+    //Defining The vairables for the Notification Class
     private int notificationID;
     private int recipientID;
     private int applicationID;
@@ -36,6 +37,7 @@ public class Notification {
         return notification;
     }
 
+    //getters
     public int getNotificationID() {
         return notificationID;
     }
