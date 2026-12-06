@@ -12,7 +12,11 @@ public class Student extends User{
         this.db = db;
         this.notificationHandler = new Notification(db);
     }
-
+    //Method view opportunities
+     public List<Opportunity> viewOpportunities() {
+        return db.fetchOpportunitiesList();
+    }
+    //getters
     public int getStudentID() { 
         return studentID; 
     }
