@@ -4,10 +4,15 @@ import java.util.List;
 public class TrainingDatabase {
     private final List<Opportunity> opportunities = new ArrayList<>();
     private final List<Application> applications = new ArrayList<>();
+    private final List<Notification> notifications = new ArrayList<>();
 
     //creats a new opportunity with an id
-    public Opportunity saveOpportunityData(String title, String description, String location) {
-        Opportunity opportunity = new Opportunity(opportunities.size() + 1,title,description,location);
+    public Opportunity saveOpportunityData(TrainingSupervisor supervisor, String title, String description, String location) {
+        if (supervisor == null) {
+            throw new IllegalArgumentException("Supervisor is invalid");
+        }
+
+        Opportunity opportunity = new Opportunity(opportunities.size() + 1,supervisor,title,description,location);
         opportunities.add(opportunity);
         return opportunity;
     }
@@ -36,6 +41,12 @@ public class TrainingDatabase {
             throw new IllegalArgumentException("Status cannot be null");
         }
         application.setStatus(status);
-        
+    }
+
+    //saves a notification with an id
+    public Notification saveNotification(int recipientID, int applicationID, String message) {
+        Notification notification = new Notification(notifications.size() + 1,recipientID,applicationID,message);
+        notifications.add(notification);
+        return notification;
     }
 }
