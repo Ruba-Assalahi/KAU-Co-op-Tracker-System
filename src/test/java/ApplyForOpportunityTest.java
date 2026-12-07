@@ -41,7 +41,6 @@ public class ApplyForOpportunityTest {
     public void nullApplicationData() {
         student.applyForOpportunity(opportunity, null);
     }
-
     //test applying for an opportunity not posted by the supervisor(not saved in the Database)
     @Test(expected = IllegalArgumentException.class)
     public void opportunityNotInTheDatabase() {
@@ -60,7 +59,7 @@ public class ApplyForOpportunityTest {
         assertTrue(notification.getMessage().contains("Ali"));
         assertTrue(notification.getMessage().contains("Java Intern"));
     }
-    //test that application notifications is sent for a failed application
+    //test that application notification is not sent for a failed application
     @Test
     public void failedApplicationDoesNotNotifyTheSupervisor() {
         try {
