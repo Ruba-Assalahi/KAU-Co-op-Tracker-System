@@ -16,6 +16,18 @@ public class Student extends User{
      public List<Opportunity> viewOpportunities() {
         return db.fetchOpportunitiesList();
     }
+    //Method apply for opportunity
+     public Application applyForOpportunity(Opportunity opportunity , String applicationData){
+         if (opportunity ==null ){
+             throw new IllegalArgumentException("No opportunity selected");
+         }
+          if (applicationData ==null || applicationData.trim().isEmpty() ){
+             throw new IllegalArgumentException("No opportunity selected");
+         }
+          Application application = db.saveStudentApplication(this, opportunity, applicationData);
+          notificationHandler.notifySupervisor(application);
+          return application;
+     }  
     //getters
     public int getStudentID() { 
         return studentID; 
