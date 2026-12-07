@@ -20,7 +20,6 @@ public class ApplyForOpportunityTest {
     @Test
     public void savesApplicationWithPendingStatus() {
         Application application = student.applyForOpportunity(opportunity, "My CV");
-
         assertEquals("My CV", application.getApplicationData());
         assertEquals(Application.ApplicationStatus.Pending, application.getStatus());
         assertEquals(opportunity, application.getOpportunity());
@@ -51,7 +50,6 @@ public class ApplyForOpportunityTest {
     @Test
     public void notifiesTheSupervisorWhoPostedTheOpportunity() {
         Application application = student.applyForOpportunity(opportunity, "My CV");
-
         assertEquals(1, supervisor.getNotifications().size());
         Notification notification = supervisor.getNotifications().get(0);
         assertEquals(application.getApplicationID(), notification.getApplicationID());
