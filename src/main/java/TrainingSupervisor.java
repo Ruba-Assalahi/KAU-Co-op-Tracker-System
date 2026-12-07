@@ -17,6 +17,16 @@ public class TrainingSupervisor extends User{
         }
         return db.saveOpportunityData(this, title, description, location);
     }
+    //Accept or reject an application (set its status to Accepted or Rejected) and notify the student
+    public Application setApplicationStatus(Application application, Application.ApplicationStatus status) {
+        if (status != Application.ApplicationStatus.Accepted
+                && status != Application.ApplicationStatus.Rejected) {
+            throw new IllegalArgumentException("Status must be Accepted or Rejected");
+        }
+        db.updateStatus(application, status);
+        notificationHandler.notifyStudent(application);
+        return application;
+    }
 
      private boolean isBlank(String s) {
         return s == null || s.trim().isEmpty();
