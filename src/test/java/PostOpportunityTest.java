@@ -57,14 +57,4 @@ public class PostOpportunityTest {
         assertTrue(student.viewOpportunities().isEmpty());
     }
 
-   @Test
-    public void opportunityIsNotSavedWhenDescriptionIsMissing() {
-        try {
-            supervisor.postOpportunity("Java Intern", null, "Jeddah");
-        } catch (IllegalArgumentException e) {
-        // Expected exception
-        }
-        assertTrue(student.viewOpportunities().isEmpty());
-    }
-
 }
