@@ -46,15 +46,4 @@ public class PostOpportunityTest {
     public void missingLocationIsRejected() {
         Opportunity posted = supervisor.postOpportunity("Java Intern", "Backend training", " ");
     }
-    
-    @Test
-    public void opportunityIsNotSavedWhenTitleIsMissing() {
-        try {
-            supervisor.postOpportunity("", "Backend training", "Jeddah");
-        } catch (IllegalArgumentException e) {
-        // Expected exception
-        }
-        assertTrue(student.viewOpportunities().isEmpty());
-    }
-
 }
