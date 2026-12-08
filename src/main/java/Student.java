@@ -22,7 +22,7 @@ public class Student extends User{
              throw new IllegalArgumentException("No opportunity selected");
          }
           if (applicationData ==null || applicationData.trim().isEmpty() ){
-             throw new IllegalArgumentException("No opportunity selected");
+             throw new IllegalArgumentException("No Application Data entered");
          }
           Application application = db.saveStudentApplication(this, opportunity, applicationData);
           notificationHandler.notifySupervisor(application);
