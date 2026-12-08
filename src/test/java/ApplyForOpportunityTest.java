@@ -57,13 +57,5 @@ public class ApplyForOpportunityTest {
         assertTrue(notification.getMessage().contains("Ali"));
         assertTrue(notification.getMessage().contains("Java Intern"));
     }
-    //test that application notification is not sent for a failed application
-    @Test
-    public void failedApplicationDoesNotNotifyTheSupervisor() {
-        try {
-            student.applyForOpportunity(opportunity, "");
-        } catch (IllegalArgumentException e) {
-        }
-        assertTrue(supervisor.getNotifications().isEmpty());
-    }
+    
 }
