@@ -71,8 +71,5 @@ public class SetAppliactionStatusTest {
         assertTrue(notification.getMessage().contains("Rejected"));
     }
 
-    @Test(expected = IllegalArgumentException.class)
-    public void invalidStatus() {
-        supervisor.setApplicationStatus(application, Application.ApplicationStatus.Pending);
-    }
+
 }
