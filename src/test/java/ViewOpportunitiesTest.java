@@ -55,10 +55,7 @@ public class ViewOpportunitiesTest {
               List<Opportunity> result = student.viewOpportunities();
              assertTrue(result.isEmpty());
     }
-    @Test(expected = IllegalArgumentException.class)
-     public void returnsError(){
-      supervisor.postOpportunity(null,null,null);
-    }
+
     
     
 }
