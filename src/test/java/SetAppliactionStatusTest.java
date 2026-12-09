@@ -11,7 +11,7 @@ public class SetAppliactionStatusTest {
 
     @Before
     public void setUp() {
-        db = new TrainingDatabase();   // fresh in-memory database for every test
+        db = new TrainingDatabase();   
         supervisor = new TrainingSupervisor(1, "Sara", "sara@company.com", "pass", "TechCorp", db);
         student = new Student(2, "Ali", "ali@uni.edu", "pass", 1001, "Computer Science", db);
         Opportunity opportunity = supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
