@@ -63,6 +63,7 @@ public class Main {
         output.println("Added " + supervisors.size() + " supervisors and " + students.size() + " students.");
         
         //each functionality is written as helper method and called to write in the output file
+        //Create an array list of oppertunities named posted it will point to the same arrayList the method postOpportunities will create
         ArrayList<Opportunity> posted = postOpportunities(supervisors, opportunityRows, output);
         viewOpportunities(students, output);
         ArrayList<Application> applications = applyForOpportunities(students, applicationRows, posted, output);
@@ -75,9 +76,13 @@ public class Main {
     //helper method post opportunities
     static ArrayList<Opportunity> postOpportunities(ArrayList<TrainingSupervisor> supervisors,ArrayList<String[]> opportunityRows,PrintWriter output) {
         output.println("\n=== 1. Supervisors post opportunities ===");
+        // create an array list that will save every succssefully added oppertunity
         ArrayList<Opportunity> posted = new ArrayList<>();
+        // the for loop wil loop over evrey array in the array list
         for (String[] p : opportunityRows) {
+            // We used the try and catch to get the error message from the postOpportunity method in the TrainingSupervisor class
             try {
+                //convert the supervisorID to int so we can search for the supervisor
                 int supervisorID = Integer.parseInt(p[1]);
                 TrainingSupervisor supervisor = findSupervisor(supervisors, supervisorID);
                 Opportunity o = supervisor.postOpportunity(field(p, 2), field(p, 3), field(p, 4));
@@ -95,9 +100,13 @@ public class Main {
     //helper method view opportunities
     static void viewOpportunities(ArrayList<Student> students,PrintWriter output) {
         output.println("\n=== 2. Students view opportunities ===");
+        // the for loop wil loop over every array in the array list
         for (Student s : students) {
+            // create an arrayList called visible , this arrayList will take the output of the viewOpportunities from the student class which is an array of all the
+            // visible opportunuties
             ArrayList<Opportunity> visible = new ArrayList<>(s.viewOpportunities());
             output.println(s.getName() + " sees "+ visible.size() + " opportunities:");
+            //print all visible ooportunities
             for (Opportunity o : visible) {
                 output.println("  " + o.getOpportunityID()+ "- " + o.getTitle()+ ", " + o.getDescription()+ ", " + o.getLocation());
             }
