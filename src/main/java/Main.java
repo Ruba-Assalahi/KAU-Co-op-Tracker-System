@@ -207,7 +207,7 @@ public class Main {
         return p[i];
     }
     
-    //helper method to check that no fields is 
+    //helper method to check that no fields is missing
     static boolean complete(String[] p, int last) {
     for (int i = 1; i <= last; i++) {
         if (field(p, i) == null) {
