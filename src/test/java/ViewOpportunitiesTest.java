@@ -14,7 +14,7 @@ public class ViewOpportunitiesTest {
         supervisor = new TrainingSupervisor(1, "Sara", "sara@company.com", "pass", "TechCorp", db);
         student = new Student(2, "Ali", "ali@uni.edu", "pass", 1001, "Computer Science", db);
     }
-
+    // Test number of opportunities
     @Test
     public void returnsOpportunities() {
         supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
@@ -23,6 +23,7 @@ public class ViewOpportunitiesTest {
         List<Opportunity> result = student.viewOpportunities();
         assertEquals(2, result.size());
     }
+    // Test opportunity titles
     @Test
     public void returnsTitle() {
         supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
@@ -32,6 +33,7 @@ public class ViewOpportunitiesTest {
         assertEquals("Java Intern", result.get(0).getTitle());
         assertEquals("Data Intern", result.get(1).getTitle());
     }
+    // Test opportunity descriptions
     @Test
     public void returnsDescription() {
         supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
@@ -41,6 +43,7 @@ public class ViewOpportunitiesTest {
         assertEquals("Backend training", result.get(0).getDescription());
         assertEquals("Data analysis training", result.get(1).getDescription());
     }
+    // Test opportunity locations
     @Test
     public void returnsLocation() {
         supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
@@ -50,12 +53,10 @@ public class ViewOpportunitiesTest {
         assertEquals("Jeddah", result.get(0).getLocation());
         assertEquals("Riyadh", result.get(1).getLocation());
     }
+    // Test empty list
     @Test
     public void returnsEmptyList() {
               List<Opportunity> result = student.viewOpportunities();
              assertTrue(result.isEmpty());
-    }
-
-    
-    
+    }   
 }
