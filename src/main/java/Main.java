@@ -32,7 +32,7 @@ public class Main {
             if (p[0].equals("SUPERVISOR")) {
                 TrainingSupervisor supervisor = null;
                 if (complete(p, 5)) {
-                    // when adding the supervisor, the ID from the file is string so we need to make it int
+                    // when adding the supervisor, the ID from the file is a string so we need to make it int
                     supervisor = new TrainingSupervisor(Integer.parseInt(p[1]), p[2], p[3], p[4], p[5], db);
                     supervisors.add(supervisor);
                 }
