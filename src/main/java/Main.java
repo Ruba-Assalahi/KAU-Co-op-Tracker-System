@@ -17,13 +17,16 @@ public class Main {
         //read from input file
         File inputFile = new File("src/input.txt");
         Scanner input = new Scanner(inputFile);
+        //while loop to loop over the input file , it will stop when there is no other line to read
         while (input.hasNextLine()) {
             String line = input.nextLine().trim();
             if (line.isEmpty()) {
                 continue;
             }
+             // Creating an array to store the values from each line , " | " means that this is another value that should be stored in a diffrent index
             String[] p = line.split("\\|");
             for (int i = 0; i < p.length; i++) {
+                //remove extra spaces
                 p[i] = p[i].trim();
             }
             if (p[0].equals("SUPERVISOR")) {
