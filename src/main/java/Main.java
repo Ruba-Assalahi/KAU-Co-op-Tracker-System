@@ -103,7 +103,7 @@ public class Main {
     static void viewOpportunities(ArrayList<Student> students,PrintWriter output) {
         output.println("\n=== 2. Students view opportunities ===");
         
-        // the for loop wil loop over every array in the array list
+        // the for loop wil loop over every student in the arraylist
         for (Student s : students) {
             // create an arrayList called visible , this arrayList will take the output of the viewOpportunities from the student class which is an array of all the
             // visible opportunuties
@@ -128,7 +128,6 @@ public class Main {
             Student student = findStudent(students, Integer.parseInt(p[1]));
             // convert the Opportunity number that the student applied to ,to int 
             int number = Integer.parseInt(p[2]);
-            //create an oopertunity object
             Opportunity opportunity = null;
             //check if the  opportunity number is in the right range ( to see if it exist or no) by comparing it to the opportunity araylist size
             if (number >= 1 && number <= posted.size()) {
@@ -152,7 +151,6 @@ public class Main {
     static void reviewApplications(ArrayList<TrainingSupervisor> supervisors, ArrayList<String[]> decisionRows,ArrayList<Application> applications,PrintWriter output) {
         output.println("\n=== 4. Supervisors review applications ===");
         
-         // Creating an array list that  will save every succssefully added deceision the supervisor decided on the applications
         for (String[] p : decisionRows) {
             //convert the supervisorID to int
             TrainingSupervisor supervisor = findSupervisor(supervisors, Integer.parseInt(p[1]));
