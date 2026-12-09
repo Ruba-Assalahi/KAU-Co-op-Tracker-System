@@ -147,13 +147,18 @@ public class Main {
     //helper method review applications
     static void reviewApplications(ArrayList<TrainingSupervisor> supervisors, ArrayList<String[]> decisionRows,ArrayList<Application> applications,PrintWriter output) {
         output.println("\n=== 4. Supervisors review applications ===");
+         // Creating an array list that  will save every succssefully added deceision the supervisor decided on the applications
         for (String[] p : decisionRows) {
+            //convert the supervisorID to int
             TrainingSupervisor supervisor = findSupervisor(supervisors, Integer.parseInt(p[1]));
+            //convert every application number to int
             int number = Integer.parseInt(p[2]);
             Application a = null;
+            //check if the application number in the right range ( to see if it exist or not) by comparing it to the application araylist size
             if (number >= 1 && number <= applications.size()) {
                 a = applications.get(number - 1);
             }
+            // We used the try and catch to get the error message from the setApplicationStatus method from the TrainingSuperviso class
             try {
                 
                 Application.ApplicationStatus status = convertStatus(field(p, 3));
