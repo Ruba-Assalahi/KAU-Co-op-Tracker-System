@@ -66,6 +66,7 @@ public class Main {
         //Create an array list of oppertunities named posted it will point to the same arrayList the method postOpportunities will create
         ArrayList<Opportunity> posted = postOpportunities(supervisors, opportunityRows, output);
         viewOpportunities(students, output);
+        
         ArrayList<Application> applications = applyForOpportunities(students, applicationRows, posted, output);
         reviewApplications(supervisors, decisionRows, applications, output);
         printNotifications(supervisors, students, output);
@@ -78,6 +79,7 @@ public class Main {
         output.println("\n=== 1. Supervisors post opportunities ===");
         // create an array list that will save every succssefully added oppertunity
         ArrayList<Opportunity> posted = new ArrayList<>();
+        
         // the for loop wil loop over evrey array in the array list
         for (String[] p : opportunityRows) {
             // We used the try and catch to get the error message from the postOpportunity method in the TrainingSupervisor class
@@ -100,6 +102,7 @@ public class Main {
     //helper method view opportunities
     static void viewOpportunities(ArrayList<Student> students,PrintWriter output) {
         output.println("\n=== 2. Students view opportunities ===");
+        
         // the for loop wil loop over every array in the array list
         for (Student s : students) {
             // create an arrayList called visible , this arrayList will take the output of the viewOpportunities from the student class which is an array of all the
@@ -118,6 +121,7 @@ public class Main {
         output.println("\n=== 3. Students apply for opportunities ===");
         // Creating an array list that  will save every succssefully added application
         ArrayList<Application> applications = new ArrayList<>();
+        
         // the for loop wil loop over every array in the array list
         for (String[] p : applicationRows) {
             //convert the studentID to int so we can search for the student
@@ -147,6 +151,7 @@ public class Main {
     //helper method review applications
     static void reviewApplications(ArrayList<TrainingSupervisor> supervisors, ArrayList<String[]> decisionRows,ArrayList<Application> applications,PrintWriter output) {
         output.println("\n=== 4. Supervisors review applications ===");
+        
          // Creating an array list that  will save every succssefully added deceision the supervisor decided on the applications
         for (String[] p : decisionRows) {
             //convert the supervisorID to int
