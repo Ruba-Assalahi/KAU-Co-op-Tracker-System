@@ -150,16 +150,13 @@ public class Main {
             }
         }
     }
-    
+
+    //helper method to convert string input to status values
     static Application.ApplicationStatus convertStatus(String value) {
         if ("Accepted".equals(value)) {
             return Application.ApplicationStatus.Accepted;
-        } 
-        else if ("Rejected".equals(value)) {
+        } else if ("Rejected".equals(value)) {
             return Application.ApplicationStatus.Rejected;
-        } 
-        else if ("Pending".equals(value)) {
-            return Application.ApplicationStatus.Pending;
         } else if (value == null) {
             return null;
         } else {
