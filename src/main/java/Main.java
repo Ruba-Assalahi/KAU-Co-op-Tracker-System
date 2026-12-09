@@ -39,11 +39,11 @@ public class Main {
             } else if (p[0].equals("STUDENT")) {
                 Student student = null;
                 if (complete(p, 6)) {
-                    // when adding the student, the ID and the studentID from the file is string so we need to make it int
+                    // when adding the student, the ID and the studentID from the file are strings so we need to make it int
                     student = new Student(Integer.parseInt(p[1]), p[2], p[3], p[4], Integer.parseInt(p[5]), p[6], db);
                     students.add(student);
                 }
-            //Opportunity, applications and decisions will not be created unlike the supervisor and the student , we will create them using the methods ahead
+            //Opportunity, applications and decisions will not be created unlike the supervisor and the student, we will create them using the methods ahead
             //so for now, we will save them as arrays in arraylists
             } else if (p[0].equals("OPPORTUNITY")) {
                 opportunityRows.add(p);
