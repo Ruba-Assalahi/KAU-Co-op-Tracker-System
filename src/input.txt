@@ -1,0 +1,14 @@
+SUPERVISOR|1|Sara Alharbi|sara@aramco.com|pass1|Aramco
+SUPERVISOR|2|Omar Alzahrani|omar@stc.com|pass2|STC
+STUDENT|11|Ali Alghamdi|ali@kau.edu.sa|pass11|2001001|Information Technology
+STUDENT|12|Noor Alsaedi|noor@kau.edu.sa|pass12|2001002|Computer Science
+OPPORTUNITY|1|Java Developer Intern|Backend development with Java|Jeddah
+OPPORTUNITY|1|Data Analyst Intern|Data cleaning and reporting|Dhahran
+OPPORTUNITY|2|Network Intern|Network monitoring and support|Riyadh
+APPLICATION|2001001|1|CV - Java projects
+APPLICATION|2001001|3|CV - Networking course
+APPLICATION|2001002|2|CV - Data analysis
+APPLICATION|2001002|1|
+DECISION|1|1|Accepted
+DECISION|2|2|Rejected
+DECISION|1|3|Accepted
