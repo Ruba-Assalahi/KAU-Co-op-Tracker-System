@@ -1,0 +1,35 @@
+Added 2 supervisors and 2 students.
+
+=== 1. Supervisors post opportunities ===
+  1- Java Developer Intern (Aramco)
+  2- Data Analyst Intern (Aramco)
+  3- Network Intern (STC)
+
+=== 2. Students view opportunities ===
+Ali Alghamdi sees 3 opportunities:
+  1- Java Developer Intern, Backend development with Java, Jeddah
+  2- Data Analyst Intern, Data cleaning and reporting, Dhahran
+  3- Network Intern, Network monitoring and support, Riyadh
+Noor Alsaedi sees 3 opportunities:
+  1- Java Developer Intern, Backend development with Java, Jeddah
+  2- Data Analyst Intern, Data cleaning and reporting, Dhahran
+  3- Network Intern, Network monitoring and support, Riyadh
+
+=== 3. Students apply for opportunities ===
+Application 1: Ali Alghamdi applied for Java Developer Intern [Pending]
+Application 2: Ali Alghamdi applied for Network Intern [Pending]
+Application 3: Noor Alsaedi applied for Data Analyst Intern [Pending]
+No Application Data entered
+
+=== 4. Supervisors review applications ===
+Application 1 is now Accepted
+Application 2 is now Rejected
+Application 3 is now Accepted
+
+=== Notifications ===
+[Supervisor Sara Alharbi] New application #1 from Ali Alghamdi for "Java Developer Intern"
+[Supervisor Sara Alharbi] New application #3 from Noor Alsaedi for "Data Analyst Intern"
+[Supervisor Omar Alzahrani] New application #2 from Ali Alghamdi for "Network Intern"
+[Student Ali Alghamdi] Your application #1 for "Java Developer Intern" was Accepted
+[Student Ali Alghamdi] Your application #2 for "Network Intern" was Rejected
+[Student Noor Alsaedi] Your application #3 for "Data Analyst Intern" was Accepted
