@@ -116,14 +116,21 @@ public class Main {
     //helper method apply for opportunities
     static ArrayList<Application> applyForOpportunities(ArrayList<Student> students,ArrayList<String[]> applicationRows,ArrayList<Opportunity> posted,PrintWriter output) {
         output.println("\n=== 3. Students apply for opportunities ===");
+        // Creating an array list that  will save every succssefully added application
         ArrayList<Application> applications = new ArrayList<>();
+        // the for loop wil loop over every array in the array list
         for (String[] p : applicationRows) {
+            //convert the studentID to int so we can search for the student
             Student student = findStudent(students, Integer.parseInt(p[1]));
+            // convert the Opportunity number that the student applied to ,to int 
             int number = Integer.parseInt(p[2]);
+            //create an oopertunity object
             Opportunity opportunity = null;
+            //check if the  opportunity number is in the right range ( to see if it exist or no) by comparing it to the opportunity araylist size
             if (number >= 1 && number <= posted.size()) {
                 opportunity = posted.get(number - 1);
             }
+            // We used the try and catch to get the error message from the applyForOpportunit  method from the student class
             try {
                 Application a = student.applyForOpportunity(opportunity, field(p, 3));
                 applications.add(a);
