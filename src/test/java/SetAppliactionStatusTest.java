@@ -17,38 +17,36 @@ public class SetAppliactionStatusTest {
         Opportunity opportunity = supervisor.postOpportunity("Java Intern", "Backend training", "Jeddah");
         application = student.applyForOpportunity(opportunity, "My CV");
     }
-
+// Test accepting an application
     @Test
     public void acceptsApplication() {
         supervisor.setApplicationStatus(application, Application.ApplicationStatus.Accepted);
 
         assertEquals(Application.ApplicationStatus.Accepted, application.getStatus());
     }
-
+// Test rejecting an application
     @Test
     public void rejectsApplication() {
         supervisor.setApplicationStatus(application, Application.ApplicationStatus.Rejected);
 
         assertEquals(Application.ApplicationStatus.Rejected, application.getStatus());
     }
-
+// Test pending status
     @Test(expected = IllegalArgumentException.class)
     public void pendingStatusTest() {
         supervisor.setApplicationStatus(application, Application.ApplicationStatus.Pending);
     }
-
+// Test null status
     @Test(expected = IllegalArgumentException.class)
     public void nullStatusTest() {
         supervisor.setApplicationStatus(application, null);
     }
-
+// Test null application
     @Test(expected = IllegalArgumentException.class)
     public void withoutApplicationTest() {
         supervisor.setApplicationStatus(null, Application.ApplicationStatus.Accepted);
     }
-
-    // ---------- Notify the student ----------
-
+// Test accepted notification
     @Test
     public void acceptedNotification() {
         supervisor.setApplicationStatus(application, Application.ApplicationStatus.Accepted);
@@ -59,7 +57,7 @@ public class SetAppliactionStatusTest {
         assertEquals(student.getUserID(), notification.getRecipientID());
         assertTrue(notification.getMessage().contains("Accepted"));
     }
-
+// Test rejected notification
     @Test
     public void rejectedNotification() {
         supervisor.setApplicationStatus(application, Application.ApplicationStatus.Rejected);
