@@ -23,7 +23,7 @@ public class Main {
             if (line.isEmpty()) {
                 continue;
             }
-             // Creating an array to store the values from each line, "|" means that this is another value that should be stored in a diffrent index
+             // Creating an array to store the values from each line, "|" means that this is another value that should be stored in a different index
             String[] p = line.split("\\|");
             for (int i = 0; i < p.length; i++) {
                 //remove extra spaces
