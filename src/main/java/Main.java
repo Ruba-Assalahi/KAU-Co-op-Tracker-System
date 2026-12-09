@@ -32,15 +32,19 @@ public class Main {
             if (p[0].equals("SUPERVISOR")) {
                 TrainingSupervisor supervisor = null;
                 if (complete(p, 5)) {
+                    // when adding the supervisor , the ID from the file is string so we need to make it int
                     supervisor = new TrainingSupervisor(Integer.parseInt(p[1]), p[2], p[3], p[4], p[5], db);
                     supervisors.add(supervisor);
                 }
             } else if (p[0].equals("STUDENT")) {
                 Student student = null;
                 if (complete(p, 6)) {
+                    // when adding the student , the ID and the studentID from the file is string so we need to make it int
                     student = new Student(Integer.parseInt(p[1]), p[2], p[3], p[4], Integer.parseInt(p[5]), p[6], db);
                     students.add(student);
                 }
+            //Opportunity , applications and decisions will not be created unlike the supervisor and the student , we will create them using the methods ahead
+            //so for now , we will save them as arrays in arraylists
             } else if (p[0].equals("OPPORTUNITY")) {
                 opportunityRows.add(p);
             } else if (p[0].equals("APPLICATION")) {
